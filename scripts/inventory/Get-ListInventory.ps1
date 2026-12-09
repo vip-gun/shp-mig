@@ -1,4 +1,4 @@
-#Requires -Version 3.0
+#Requires -Version 4.0
 <#
 .SYNOPSIS
   Per-list workflows, custom event receivers and InfoPath forms. Can be slow on large farms.
@@ -25,7 +25,7 @@ foreach ($site in Get-SPSite -Limit All) {
           [void]$ev.Add([pscustomobject]@{Web=$web.Url; List=$l.Title; Type=$r.Type; Assembly=$r.Assembly; Class=$r.Class})
         }
       }
-      if ($l.BaseTemplate -eq 'XMLForm' -or ($l.ContentTypes | ? { $_.DocumentTemplate -match '\.xsn$' })) {
+      if ($l.BaseTemplate -eq 'XMLForm' -or ($l.ContentTypes | Where-Object { $_.DocumentTemplate -match '\.xsn$' })) {
         [void]$ip.Add([pscustomobject]@{Web=$web.Url; List=$l.Title; Items=$l.ItemCount})
       }
     }
@@ -36,4 +36,4 @@ foreach ($site in Get-SPSite -Limit All) {
 $wf | Export-Csv "$o\workflows.csv" -NoTypeInformation
 $ev | Export-Csv "$o\eventreceivers.csv" -NoTypeInformation
 $ip | Export-Csv "$o\infopath.csv" -NoTypeInformation
-Get-SPInfoPathFormTemplate | Select Name, FormTemplateStatus | Export-Csv "$o\infopath-admin.csv" -NoTypeInformation
+Get-SPInfoPathFormTemplate | Select-Object Name, FormTemplateStatus | Export-Csv "$o\infopath-admin.csv" -NoTypeInformation

@@ -2,6 +2,8 @@
 
 Companion scripts for [README.md](../README.md). Run PowerShell scripts in the **SharePoint Management Shell** on a SharePoint 2013 server (farm admin / shell admin rights).
 
+> **PowerShell 4.0 compatible** (Windows Server 2012 R2 default). Checked statically with PSScriptAnalyzer's `PSUseCompatibleSyntax`/`PSUseCompatibleCommands` against the Windows Server 2012 R2 / PowerShell 4.0 profile (see `PSScriptAnalyzerSettings.psd1`). Not executed on a real 4.0 host: confirm on your farm.
+
 > Scripts were written from knowledge of the SharePoint 2013 object model and have **not** been run against a real farm. Test each one on a non-production farm first. Scripts marked **CHANGES DATA** modify the farm: use a restored test copy only.
 
 | Script | Purpose | Changes data | Guideline section |

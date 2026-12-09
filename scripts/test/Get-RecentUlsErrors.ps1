@@ -1,4 +1,4 @@
-#Requires -Version 3.0
+#Requires -Version 4.0
 <#
 .SYNOPSIS
   Unexpected/High ULS entries from the last N minutes.

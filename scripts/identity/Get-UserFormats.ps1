@@ -1,4 +1,4 @@
-#Requires -Version 3.0
+#Requires -Version 4.0
 <#
 .SYNOPSIS
   Users per site in classic vs Windows-claims format (run before and after conversion).
@@ -21,4 +21,4 @@ $rows = foreach ($site in Get-SPSite -Limit All) {
   $site.Dispose()
 }
 $rows | Export-Csv "$o\users.csv" -NoTypeInformation
-$rows | Group { if ($_.Login -match '^i:0#\.w\|') {'WindowsClaims'} elseif ($_.Login -match '\\') {'Classic'} else {'Other'} } | Select Name, Count
+$rows | Group-Object { if ($_.Login -match '^i:0#\.w\|') {'WindowsClaims'} elseif ($_.Login -match '\\') {'Classic'} else {'Other'} } | Select-Object Name, Count

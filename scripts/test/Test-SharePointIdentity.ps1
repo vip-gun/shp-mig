@@ -1,4 +1,4 @@
-#Requires -Version 3.0
+#Requires -Version 4.0
 <#
 .SYNOPSIS
   Smoke test: who does SharePoint think I am, and what can I see? Run per URL/zone/host name and as several users.
