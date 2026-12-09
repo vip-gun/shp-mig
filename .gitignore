@@ -11,9 +11,9 @@ output/
 perms-*.csv
 before*.csv
 after*.csv
-code-scan.*
-testdb-*.txt
-farm.txt
+/code-scan.*
+/testdb-*.txt
+/farm.txt
 
 # ---- Farm / database artefacts ----
 *.bak
