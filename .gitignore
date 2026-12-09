@@ -63,3 +63,7 @@ web.config
 *.swp
 *~
 Thumbs.db
+
+# ---- Generated docs site ----
+site/
+.venv/

@@ -1,0 +1,58 @@
+site_name: SharePoint 2013 → SE migration guide
+site_description: Guidelines, inventory exercises, test scripts and runbooks for retiring SharePoint 2013 on-premise
+repo_url: https://github.com/vip-gun/shp-mig
+edit_uri: edit/main/docs/
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+plugins:
+  - search
+  - macros
+
+extra:
+  # Base URL for links to scripts (they live outside docs/). Change if the repo moves.
+  repo_blob: https://github.com/vip-gun/shp-mig/blob/main
+
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+
+nav:
+  - Overview: index.md
+  - Developer rules: developer-rules.md
+  - Inventory exercises: inventory.md
+  - Code and data scan: code-scan.md
+  - Test farm and conversion: test-and-conversion.md
+  - Runbooks and checklist: runbooks.md
