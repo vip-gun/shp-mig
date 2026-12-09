@@ -3,7 +3,7 @@
 .SYNOPSIS
   Content database size and Test-SPContentDatabase output per database.
 .NOTES
-  Part of the SharePoint 2013 migration guidelines (GUIDELINES.md).
+  Part of the SharePoint 2013 migration guidelines (README.md).
   Run in the SharePoint Management Shell on a SharePoint server.
   Read-only: makes no changes.
 #>

@@ -3,7 +3,7 @@
 .SYNOPSIS
   Permission snapshot (web and list level, SharePoint group members) with normalised principals so classic and claims runs are comparable.
 .NOTES
-  Part of the SharePoint 2013 migration guidelines (GUIDELINES.md).
+  Part of the SharePoint 2013 migration guidelines (README.md).
   Run in the SharePoint Management Shell on a SharePoint server.
   Read-only: makes no changes.
   Item-level unique permissions are not included.

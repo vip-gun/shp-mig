@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Scan source/scripts/config for identity-sensitive patterns (see GUIDELINES.md section 4.1).
+# Scan source/scripts/config for identity-sensitive patterns (see README.md section 4.1).
 # Usage: ./Scan-Code.sh [path]   (requires ripgrep)
 set -euo pipefail
 rg -n -i --glob '!*.dll' \

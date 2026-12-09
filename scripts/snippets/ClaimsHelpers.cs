@@ -1,5 +1,5 @@
 // Illustrative snippets for full-trust SharePoint code (not a complete project).
-// Part of the SharePoint 2013 migration guidelines (GUIDELINES.md).
+// Part of the SharePoint 2013 migration guidelines (README.md).
 
 // Decode a claims login to the original account name
 var mgr = Microsoft.SharePoint.Administration.Claims.SPClaimProviderManager.Local;

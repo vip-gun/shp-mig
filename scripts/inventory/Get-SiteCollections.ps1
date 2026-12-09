@@ -3,7 +3,7 @@
 .SYNOPSIS
   Site collection list with size, owner, last modification.
 .NOTES
-  Part of the SharePoint 2013 migration guidelines (GUIDELINES.md).
+  Part of the SharePoint 2013 migration guidelines (README.md).
   Run in the SharePoint Management Shell on a SharePoint server.
   Read-only: makes no changes.
 #>

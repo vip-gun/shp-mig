@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-  Scan source/scripts/config for identity-sensitive patterns (GUIDELINES.md section 4.1). Read-only.
+  Scan source/scripts/config for identity-sensitive patterns (README.md section 4.1). Read-only.
 #>
 param([string]$Path = '.', [string]$Out = 'C:\inv\code-scan.csv')
 New-Item (Split-Path $Out) -ItemType Directory -Force | Out-Null

@@ -3,7 +3,7 @@
 .SYNOPSIS
   Set the object-cache super user/reader accounts to claims format.
 .NOTES
-  Part of the SharePoint 2013 migration guidelines (GUIDELINES.md).
+  Part of the SharePoint 2013 migration guidelines (README.md).
   Run in the SharePoint Management Shell on a SharePoint server.
   ** CHANGES DATA: run on a restored TEST farm first, never on production first. **
   Policies granting these accounts Full Control / Full Read must also exist.

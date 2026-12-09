@@ -1,6 +1,6 @@
 # Scripts
 
-Companion scripts for [GUIDELINES.md](../GUIDELINES.md). Run PowerShell scripts in the **SharePoint Management Shell** on a SharePoint 2013 server (farm admin / shell admin rights).
+Companion scripts for [README.md](../README.md). Run PowerShell scripts in the **SharePoint Management Shell** on a SharePoint 2013 server (farm admin / shell admin rights).
 
 > Scripts were written from knowledge of the SharePoint 2013 object model and have **not** been run against a real farm. Test each one on a non-production farm first. Scripts marked **CHANGES DATA** modify the farm: use a restored test copy only.
 

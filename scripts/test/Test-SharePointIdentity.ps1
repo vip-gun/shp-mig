@@ -3,7 +3,7 @@
 .SYNOPSIS
   Smoke test: who does SharePoint think I am, and what can I see? Run per URL/zone/host name and as several users.
 .NOTES
-  Part of the SharePoint 2013 migration guidelines (GUIDELINES.md).
+  Part of the SharePoint 2013 migration guidelines (README.md).
   Run in the SharePoint Management Shell on a SharePoint server.
   Read-only: makes no changes.
   Expected after conversion: LoginName like i:0#.w|domain\user.

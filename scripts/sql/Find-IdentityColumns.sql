@@ -1,5 +1,5 @@
 -- Candidate columns that might hold login names (run on YOUR OWN databases only,
--- never on SharePoint content databases). Read-only. See GUIDELINES.md section 4.2.
+-- never on SharePoint content databases). Read-only. See README.md section 4.2.
 -- Candidate columns that might hold login names
 SELECT t.name AS tbl, c.name AS col, ty.name AS type
 FROM sys.columns c
