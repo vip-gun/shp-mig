@@ -1,0 +1,65 @@
+# ---- Private project memory / assistant files (never share) ----
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# ---- Output of the inventory/test scripts (contains real server, user, permission data) ----
+inv/
+inventory-output/
+output/
+*.csv
+perms-*.csv
+before*.csv
+after*.csv
+code-scan.*
+testdb-*.txt
+farm.txt
+
+# ---- Farm / database artefacts ----
+*.bak
+*.mdf
+*.ldf
+*.bacpac
+*.cmp
+*.wsp
+*.dll
+*.pdb
+*.log
+*.ulslog
+
+# ---- Secrets, credentials, certificates ----
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*.keytab
+*.kdbx
+*.secret
+*.secrets
+secrets/
+credentials*
+*.cred
+*.clixml
+*password*
+*.publishsettings
+appsettings.*.json
+local.settings.json
+
+# ---- Local config that may hold server names / accounts ----
+*.local.*
+config.local/
+hosts.txt
+web.config
+*.config.user
+
+# ---- Editor / OS noise ----
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
